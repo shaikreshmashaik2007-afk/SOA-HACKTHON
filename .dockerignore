@@ -1,0 +1,8 @@
+.git
+.github
+.metadata
+sts-4.28.1.RELEASE
+**/target
+**/.mvn
+**/mvnw
+**/mvnw.cmd
